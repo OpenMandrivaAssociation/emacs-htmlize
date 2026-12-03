@@ -1,7 +1,7 @@
 %define rname 	htmlize
 %define name 	emacs-%{rname}
 %define version 1.59
-%define release  3
+%define release  4
 
 Summary: 	HTML-ize font-lock buffers
 Name: 		%{name}
@@ -9,7 +9,7 @@ Version:	%{version}
 Release: 	%{release}
 Epoch:		0
 Group: 		Editors
-Url:		https://fly.srk.fer.hr/~hniksic/emacs/
+Url:		https://github.com/emacsorphanage/htmlize
 Source0: 	%{url}%{rname}.el.lzma
 License: 	GPLv2+
 BuildArch:	noarch
